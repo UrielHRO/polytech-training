@@ -15,7 +15,7 @@ spec:
         app: result
     spec:
       containers:
-        - image: ghcr.io/avistotelecom/polytech-training/result:latest
+        - image: ghcr.io/urielhro/polytech-training/result:latest
           name: result
           ports:
             - containerPort: 4000

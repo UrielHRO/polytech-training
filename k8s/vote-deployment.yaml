@@ -15,7 +15,7 @@ spec:
         app: vote
     spec:
       containers:
-        - image: ghcr.io/avistotelecom/polytech-training/vote:latest
+        - image: ghcr.io/urielhro/polytech-training/vote:latest
           name: vote
           ports:
             - containerPort: 8080

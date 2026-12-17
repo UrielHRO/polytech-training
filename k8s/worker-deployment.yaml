@@ -15,7 +15,7 @@ spec:
         app: worker
     spec:
       containers:
-        - image: ghcr.io/avistotelecom/polytech-training/worker:latest
+        - image: ghcr.io/urielhro/polytech-training/worker:latest
           name: worker
           ports:
             - containerPort: 8080
