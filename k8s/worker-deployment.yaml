@@ -38,6 +38,14 @@ spec:
               port: healthz
           env:
             - name: VALKEY_URL
-              value: valkey://valkey:6379/0
+              valueFrom:
+                secretKeyRef:
+                  name: worker-secret
+                  key: VALKEY_URL
             - name: POSTGRES_URL
-              value: postgres://postgres:postgres@db:5432/postgres
+              valueFrom:
+                secretKeyRef:
+                  name: worker-secret
+                  key: POSTGRES_URL
+            - name: FEATURE_CACHE_WARMUP
+              value: "true"
